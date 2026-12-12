@@ -4,9 +4,7 @@
   <img src="angel.png" alt="Angel Logo" width="200">
   <p><b>Controla tu Add-on Angel Sudo Agent directamente desde Home Assistant</b></p>
   
-  [![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge&logo=home-assistant)](https://github.com/DIAZGZA/Angel)
-  [![License](https://img.shields.io/badge/License-Open%20Source-green?style=for-the-badge)](LICENSE)
-</div>
+[![Abrir en Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=angel_agent&category=integration)
 
 > **Créditos:** Este proyecto es una adaptación del trabajo original de **[@carlostkd](https://github.com/carlostkd)**. Repositorio original: [https://github.com/carlostkd/Angel](https://github.com/carlostkd/Angel).
 
@@ -24,16 +22,20 @@ Esta integración personalizada (`angel_agent`) complementa al **Add-on Angel Su
 
 ## 🚀 Instalación
 
-### Opción 1: Añadir el repositorio a HACS (Recomendado)
+### Opción 1: Marketplace / HACS (Recomendado)
 
-Si tienes **HACS** instalado, puedes añadir este repositorio como repositorio personalizado de integraciones con un solo clic:
-
-[![Añadir a HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Angel&category=integration)
+[![Añadir repositorio a Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=angel_agent&category=integration)
 
 **Pasos manuales:**
-1. Abre **HACS** en Home Assistant.
-2. Ve a **Integraciones** y haz clic en los **tres puntos** (arriba a la derecha).
-3. Selecciona **Repositorios personalizados**.
-4. Añade la URL de este repositorio:
-   ```text
-   https://github.com/DIAZGZA/Angel
+1. Ve a **Ajustes > Marketplace** (o HACS en versiones anteriores).
+2. Pulsa los tres puntos y selecciona **Repositorios personalizados**.
+3. Añade la URL: `https://github.com/DIAZGZA/angel_agent`
+4. Categoría: **Integration**.
+5. Busca **Angel Sudo Agent**, instálalo y reinicia Home Assistant.
+6. Ve a **Ajustes > Dispositivos y Servicios > Añadir integración** y busca **Angel Sudo Agent**.
+
+### Opción 2: Instalación Manual
+1. Descarga la carpeta `custom_components/angel_agent` de este repositorio.
+2. Cópiala a la carpeta `config/custom_components/` de tu Home Assistant.
+3. Reinicia Home Assistant.
+4. Añade la integración desde **Ajustes > Dispositivos y Servicios**.
