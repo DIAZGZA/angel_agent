@@ -1,9 +1,0 @@
-{
-  "domain": "angel_agent",
-  "name": "Angel Sudo Agent",
-  "version": "1.0.0",
-  "config_flow": true,
-  "documentation": "https://github.com/DIAZGZA/Angel",
-  "iot_class": "local_polling",
-  "integration_type": "service"
-}
